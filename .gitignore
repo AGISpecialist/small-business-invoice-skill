@@ -1,0 +1,25 @@
+# Secrets & local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.keystore
+*.jks
+.admin-setup-code
+.bootstrap-secret
+.admin-secret
+.server-secrets
+.controller-key
+config.json
+.wrangler/
+
+# Dependencies, builds, caches
+node_modules/
+.venv/
+__pycache__/
+dist/
+build/
+*.zip
+*.apk
+*.exe
